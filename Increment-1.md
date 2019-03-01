@@ -3,8 +3,8 @@
 ***
 
 ### Team Members
-Brett Recker - Class ID: 22
-Redwan Al Badawi Class ID: 1
+**Brett Recker** - Class ID: 22 <br>
+**Redwan Al Badawi** -  Class ID: 1
 
 ## Increment Goals and Objectives
 For this increment, our main objectives were to research similar systems, get an idea for the database schema, and investigate technologies that can be used to implement our project.

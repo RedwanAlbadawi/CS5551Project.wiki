@@ -30,4 +30,7 @@ Below is our Login page UI mockup (more discussion regarding this page later):
 
 Below is our Login page UI mockup (more discussion regarding this page later):
 ![](https://github.com/RedwanAlbadawi/CS5551Project/blob/master/Diagrams/ModelKB_Register_UI.png)
- 
+
+Our home page mockup has not been completed yet, but will feature predefined filtering and comparison options, as well graphical output to visualize the deep learning data.  In Brett's current role at Cerner, he uses a database web app called Data Dash which our home page will be based on:
+
+![](https://github.com/RedwanAlbadawi/CS5551Project/blob/master/Diagrams/datadash.png)

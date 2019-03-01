@@ -60,3 +60,8 @@ Firebase Image Storage: https://firebase.google.com/docs/storage/web/create-refe
 Currently, the header only features a logo and title.  Moving forward, this may include app level menus/features so it was built as a separate component.  The login page is rather simple, featuring two inputs for user's email and password.  Upon successful login the app will route to the home page.  This page also has a link for new user registration.
 
 **Register Component:**
+
+![](https://github.com/RedwanAlbadawi/CS5551Project/blob/master/Diagrams/register-page.png)
+
+Rather simple as well, this component will validate user inputs upon registration.  It will ensure the passwords entered match, and are strong enough.  Also, validation will be performed on the email.
+

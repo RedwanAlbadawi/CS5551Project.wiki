@@ -65,3 +65,14 @@ Currently, the header only features a logo and title.  Moving forward, this may 
 
 Rather simple as well, this component will validate user inputs upon registration.  It will ensure the passwords entered match, and are strong enough.  Also, validation will be performed on the email.
 
+### Future Direction
+
+Moving forward, the main home component will be stood up with functionality to store ModelKB data.  An example of this data can be found using the link below:
+
+https://github.com/RedwanAlbadawi/CS5551Project/tree/master/ModelKB%20-%20Artifacts/test%20cases
+
+This will require integrating Firebase within our app.
+
+The login and registration authentication service will be fully implemented ensuring to track user sessions appropriately.
+
+

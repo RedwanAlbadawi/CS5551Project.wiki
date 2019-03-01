@@ -26,7 +26,7 @@ Using Amazon's ML model as guidance, we created the following database schema di
 
 ![](https://github.com/RedwanAlbadawi/CS5551Project/blob/master/Diagrams/database_diagram.png)
 
-The main table in our database is **PROJECT**.  This table will hold the project details (name, owner, date) as well as a unique id.  Each project will have 1 to many experiments, making the **EXPERIMENT** table the direct dependent.  This table will contain all the infomation parsed from the metadata flat file.  Next, the **EXPERIMENT_ARTIFACT** table will store the additional artifact's type and id which can then be linked to **ARTIFACT_IMAGE** and **ARTIFACT_METADATA**.  These table will store pertain data to each artifact type.
+The main table in our database is **PROJECT**.  This table will hold the project details (name, owner, date) as well as a unique id.  Each project will have 1 to many experiments, making the **EXPERIMENT** table the direct descendant.  This table will contain all the infomation parsed from the metadata flat file.  Next, the **EXPERIMENT_ARTIFACT** table will store the additional artifact's type and id which can then be linked to **ARTIFACT_IMAGE** and **ARTIFACT_METADATA**.  These table will store pertain data to each artifact type.
 
 This schema is a work in progress, and will we review with our project manager to determine what changes should be applied.
 

@@ -25,7 +25,9 @@ The main table in our database is **PROJECT**.  This table will hold the project
 This schema is a work in progress, and will we review with our project manager to determine what changes should be applied.
 
 ### Login/Register UI Mockup
-
+Below is our Login page UI mockup (more discussion regarding this page later): 
 ![](https://github.com/RedwanAlbadawi/CS5551Project/blob/master/Diagrams/ModelKB_Login_UI.png)<br><br>
+
+Below is our Login page UI mockup (more discussion regarding this page later):
 ![](https://github.com/RedwanAlbadawi/CS5551Project/blob/master/Diagrams/ModelKB_Register_UI.png)
  

@@ -42,4 +42,6 @@ Our home page mockup has not been completed yet, but will feature predefined fil
 
 ![](https://github.com/RedwanAlbadawi/CS5551Project/blob/master/Diagrams/datadash.png)
 
+### Database Details
 
+Our project will utilize Firebase's Authentication and Realtime Database technologies.

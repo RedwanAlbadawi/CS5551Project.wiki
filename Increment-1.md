@@ -51,4 +51,12 @@ The ModelKB data will be stored using Firebase's Realtime Database.  This is a N
 Firebase File Metadata storage: https://firebase.google.com/docs/storage/web/file-metadata
 Firebase Image Storage: https://firebase.google.com/docs/storage/web/create-reference
 
-### 
+### Current Implementation
+
+**Header/Navigation and Login Components:**
+
+![](https://github.com/RedwanAlbadawi/CS5551Project/blob/master/Diagrams/header-login.png)
+
+Currently, the header only features a logo and title.  Moving forward, this may feature app level menus/features so it was built as a separate component.  The login page is rather simple, feature two inputs for user's email and password.  Upon successful login the app will route to the home page.  This page also has a link for new user registration.
+
+**Register Component:**

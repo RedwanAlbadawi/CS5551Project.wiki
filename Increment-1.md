@@ -44,4 +44,11 @@ Our home page mockup has not been completed yet, but will feature predefined fil
 
 ### Database Details
 
-Our project will utilize Firebase's Authentication and Realtime Database technologies.
+Our project will utilize Firebase's Authentication service for login and register actives.  Users will be registered with their email address and password.
+
+The ModelKB data will be stored using Firebase's Realtime Database.  This is a NoSQL cloud database which uses key-value pairs.  Further investigation will be necessary to ensure our database schema integrates with Firebase appropriately.
+
+Firebase File Metadata storage: https://firebase.google.com/docs/storage/web/file-metadata
+Firebase Image Storage: https://firebase.google.com/docs/storage/web/create-reference
+
+### 

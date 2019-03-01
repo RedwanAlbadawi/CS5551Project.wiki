@@ -18,7 +18,9 @@ These papers provided insight on the architecture and functionality of a deep le
 
 ![](https://github.com/RedwanAlbadawi/CS5551Project/blob/master/Diagrams/amazon_schema.png)
 
-Throughout that process, we created a preliminary database model diagram, as well as UI mockups of the login and register pages.  
+Throughout that process, we created a preliminary database model diagram, as well as UI mockups of the login and register pages.
+
+### Basic Architecture
 
 ### Database Model
 

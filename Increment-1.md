@@ -57,6 +57,6 @@ Firebase Image Storage: https://firebase.google.com/docs/storage/web/create-refe
 
 ![](https://github.com/RedwanAlbadawi/CS5551Project/blob/master/Diagrams/header-login.png)
 
-Currently, the header only features a logo and title.  Moving forward, this may feature app level menus/features so it was built as a separate component.  The login page is rather simple, feature two inputs for user's email and password.  Upon successful login the app will route to the home page.  This page also has a link for new user registration.
+Currently, the header only features a logo and title.  Moving forward, this may include app level menus/features so it was built as a separate component.  The login page is rather simple, featuring two inputs for user's email and password.  Upon successful login the app will route to the home page.  This page also has a link for new user registration.
 
 **Register Component:**

@@ -22,6 +22,8 @@ Throughout that process, we created a preliminary database model diagram, as wel
 
 ### Basic Architecture
 
+![](https://github.com/RedwanAlbadawi/CS5551Project/blob/master/Diagrams/modelkb_arch.png)
+
 ### Database Model
 
 Using Amazon's ML model as guidance, we created the following database schema diagram for our project:

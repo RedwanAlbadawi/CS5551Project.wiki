@@ -2,5 +2,5 @@
 
 ## Increment Goals and Objectives
 
-Research
-* We reviewed two papers regarding similar system
+* **Research**
+We reviewed two papers regarding similar system

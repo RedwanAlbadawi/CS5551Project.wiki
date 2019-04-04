@@ -31,7 +31,9 @@ The MODELDB-UPLOAD Component contains an input form for the user to post experim
 
 ![](https://github.com/RedwanAlbadawi/CS5551Project/blob/master/Increment%202/modeldb_upload_form.png)
 
+![](https://github.com/RedwanAlbadawi/CS5551Project/blob/master/Increment%202/modeldb_upload_mongodb.png)
+
 This newly created experiment can then be seen on the MODELDB-DETAIL component:
 
-![](https://github.com/RedwanAlbadawi/CS5551Project/blob/master/Increment%202/modeldb_upload_mongodb.png)
+![](https://github.com/RedwanAlbadawi/CS5551Project/blob/master/Increment%202/2019-04-03_22h05_14.png)
 

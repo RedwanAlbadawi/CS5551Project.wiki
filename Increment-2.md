@@ -27,7 +27,7 @@ The MODELDB-DETAIL component is accessed by clicking on an experiment from the M
 
 ## MODELDB-UPLOAD Component
 
-The MODELDB-UPLOAD Component contains an input form for the user to post experiment details to MongoDB.  It also has a button to choose multiple files for upload.  Currently, this button is not functioning but moving forward I want to be able to select all experiment files and process accordingly.  The .h5 will be parsed and automatically file out the details form for viewing by the user.  Then, the pictures will be uploaded to MongoDB and seen on this page.  Lastly, the metadata file will post to MongoDB and notify the user when successfully uploaded.
+The MODELDB-UPLOAD Component contains an input form for the user to post experiment details to MongoDB.  It also has a button to choose multiple files for upload.  Currently, this button is not functioning but moving forward I want to be able to select all experiment files and process accordingly.  The .h5 will be parsed and automatically fill out the details form for viewing by the user.  Then, the pictures will be uploaded to MongoDB and seen on this page.  Lastly, the metadata file will post to MongoDB and notify the user when successfully uploaded.
 
 ![](https://github.com/RedwanAlbadawi/CS5551Project/blob/master/Increment%202/modeldb_upload_form.png)
 

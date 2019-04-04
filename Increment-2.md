@@ -7,9 +7,9 @@
 **Redwan Al Badawi** -  Class ID: 1
 
 ## Increment Goals and Objectives
-For this increment our main objectives were to upload the artifacts into the database.  I was having difficulty figuring out how to select multiple files, parse through the flat file to post as name/value pairs, along with the pictures and metadata.  Therefore, I implemented a rest api to post and get form data.
+For this increment our main objectives were to upload the experiment artifacts into MongoDB.  I was having difficulty figuring out how to select multiple files, parse through the flat file to post as name/value pairs, along with the pictures and metadata.  Therefore, I implemented a REST API to post and get textual form data.  This allowed me to become more comfortable with REST API's to build on for project increment 3.
 
-I did, however, add to the login and register authentication service to ensure guards were placed on the other routes as well as adding a logout button.
+I did, however, add to the authentication service to ensure guards were placed on the other routes as well as adding a logout button to the navigation bar.
 
 ## MODELDB Component
 

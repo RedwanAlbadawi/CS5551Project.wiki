@@ -5,3 +5,35 @@
 ### Team Members
 **Brett Recker** - Class ID: 22 <br>
 **Redwan Al Badawi** -  Class ID: 1
+
+## Increment Goals and Objectives
+For this increment our main objectives were to upload the artifacts into the database.  I was having difficulty figuring out how to select multiple files, parse through the flat file to post as name/value pairs, along with the pictures and metadata.  Therefore, I implemented a rest api to post and get form data.
+
+I did, however, add to the login and register authentication service to ensure guards were placed on the other routes as well as adding a logout button.
+
+## MODELDB Component
+
+The MODELDB component loads all experiments which are currently stored in MongoDB for viewing.  Moving forward I would like to add filtering so a user can view experiments based off the model_name, framework, or other criteria.
+
+![](https://github.com/RedwanAlbadawi/CS5551Project/blob/master/Increment%202/mongodb_start.png)
+
+![](https://github.com/RedwanAlbadawi/CS5551Project/blob/master/Increment%202/modeldb_mongodb_start.png)
+
+## MODELDB-DETAIL Component
+
+The MODELDB-DETAIL component is accessed by clicking on an experiment from the MODELDB page.  This will load a form which contains all data for that experiment.  Next, I want to be able to post the pictures related to the experiment so they can be viewed here as well as an option to download the metadata file.
+
+![](https://github.com/RedwanAlbadawi/CS5551Project/blob/master/Increment%202/modeldb_details.png)
+
+## MODELDB-UPLOAD Component
+
+The MODELDB-UPLOAD Component contains an input form for the user to post experiment details to MongoDB.  It also has a button to choose multiple files for upload.  Currently, this button is not functioning but moving forward I want to be able to select all experiment files and process accordingly.  The .h5 will be parsed and automatically file out the details form for viewing by the user.  Then, the pictures will be uploaded to MongoDB and seen on this page.  Lastly, the metadata file will post to MongoDB and notify the user when successfully uploaded.
+
+![](https://github.com/RedwanAlbadawi/CS5551Project/blob/master/Increment%202/modeldb_upload_form.png)
+
+![](https://github.com/RedwanAlbadawi/CS5551Project/blob/master/Increment%202/modeldb_details_after_add.png)
+
+This newly created experiment can then be seen on the MODELDB-DETAIL component:
+
+![](https://github.com/RedwanAlbadawi/CS5551Project/blob/master/Increment%202/modeldb_upload_mongodb.png)
+

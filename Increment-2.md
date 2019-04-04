@@ -37,3 +37,6 @@ This newly created experiment can then be seen on the MODELDB-DETAIL component:
 
 ![](https://github.com/RedwanAlbadawi/CS5551Project/blob/master/Increment%202/2019-04-03_22h05_14.png)
 
+# Outcome
+
+This project still has a long ways to go and I hope to be able to implement all desired functionality.  Thus far I have implement registration through Firebase and a REST API with MongoDB.  From my research, it appears I will need to implement Multer or GridFS to be able to upload files to the database.  This will be depenedent on the artifact file's size as GridFS supports file with a maximum size of 16MB.

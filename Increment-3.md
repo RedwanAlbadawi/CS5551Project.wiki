@@ -30,3 +30,7 @@ Also, a route setup to return details for a single file within a collection:
 Lastly, I have a route setup to display a single image file within a collection:
 
 ![](https://github.com/RedwanAlbadawi/CS5551Project/blob/master/Increment%203/view_image_api.png)
+
+## Outcome
+
+To finish our project, we need to fully integrate this API with our front end angular code to display all experiement details.  We will display all the details from the metadata file as well as all associated images.  Lastly, we will provide a download link to the user for the .h5 file.

@@ -6,6 +6,10 @@
 **Brett Recker** - Class ID: 22 <br>
 **Redwan Al Badawi** -  Class ID: 1
 
+## Video
+[video1](## Video https://github.com/RedwanAlbadawi/CS5551Project/blob/master/Increment%204/increment-4.mp4)
+[video2](https://drive.google.com/file/d/1zkixnXhPXniUhU-tbpDcOs_JpSaZfBmE/view?usp=sharing)
+
 ## A Database System for Deep Learning 
 Deep learning experiments provide a rich set of artifacts which include the model’s architecture, the weights of the models, a set of hyperparameters, and several other files.  We were tasked with building a database system that can handle storing these artifacts, query and retrieve these artifacts in a team manner, and provide the capability to compare two or more versions in the database.
 

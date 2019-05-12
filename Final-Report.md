@@ -54,19 +54,19 @@ This required a new get route to be added to the app.js file for returning all c
 
 Clicking these links will open the artifacts in a separate window:
 
-![](https://github.com/RedwanAlbadawi/ModelKBDB/blob/master/Increment%204/links_open.png)
+![](https://github.com/RedwanAlbadawi/CS5551Project/blob/master/Increment%204/links_open.png)
 
-![](https://github.com/RedwanAlbadawi/ModelKBDB/blob/master/Increment%204/metadata_displays.png)
+![](https://github.com/RedwanAlbadawi/CS5551Project/blob/master/Increment%204/metadata_displays.png)
 
 Clicking the hyperlink for a .h5 file automatically downloads it:
 
-![](https://github.com/RedwanAlbadawi/ModelKBDB/blob/master/Increment%204/h5_file_downloads.png)
+![](https://github.com/RedwanAlbadawi/CS5551Project/blob/master/Increment%204/h5_file_downloads.png)
 
 ##Search Part
 
-![](https://github.com/RedwanAlbadawi/ModelKBDB/blob/master/final_report/search.png)
+![](https://github.com/RedwanAlbadawi/CS5551Project/blob/master/final_report/search.PNG)
 
-![](https://github.com/RedwanAlbadawi/ModelKBDB/blob/master/final_report/search2.png)
+![](https://github.com/RedwanAlbadawi/CS5551Project/blob/master/final_report/search2.PNG)
 
 ![](https://github.com/RedwanAlbadawi/CS5551Project/blob/master/final_report/code.PNG)
 

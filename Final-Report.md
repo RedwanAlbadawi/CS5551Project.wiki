@@ -28,7 +28,7 @@ Below is our Login page UI :
 
 ![](https://github.com/RedwanAlbadawi/CS5551Project/blob/master/Diagrams/register-page.png)
 
-##The Upload and Display for model file 
+## The Upload and Display for model file 
 
 ![](https://github.com/RedwanAlbadawi/ModelKBDB/blob/master/Increment%204/modelkb_page_multiple_uploads.png)
 

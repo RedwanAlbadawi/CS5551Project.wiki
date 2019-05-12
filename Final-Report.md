@@ -15,11 +15,11 @@ Our objective was to create a user friendly web application for uploading Deep L
 
 ## Technologies and Applications
 
-![](https://github.com/RedwanAlbadawi/CS5551Project/blob/master/final_report/Technologies_and_Applications.png)
+![](https://github.com/RedwanAlbadawi/CS5551Project/blob/master/final_report/Technologies_and_Applications.PNG)
 
 ## Architecture
 
-![](https://github.com/RedwanAlbadawi/CS5551Project/blob/master/final_report/Architecture.png)
+![](https://github.com/RedwanAlbadawi/CS5551Project/blob/master/final_report/Architecture.PNG)
 
 
 ### Login/Register UI 
@@ -68,15 +68,15 @@ Clicking the hyperlink for a .h5 file automatically downloads it:
 
 ![](https://github.com/RedwanAlbadawi/ModelKBDB/blob/master/final_report/search2.png)
 
-![](https://github.com/RedwanAlbadawi/ModelKBDB/blob/master/final_report/code.png)
+![](https://github.com/RedwanAlbadawi/CS5551Project/blob/master/final_report/code.PNG)
 
-![](https://github.com/RedwanAlbadawi/ModelKBDB/blob/master/final_report/code.png)
+![](https://github.com/RedwanAlbadawi/CS5551Project/blob/master/final_report/code2.PNG)
 
 ##Chart For Compare part
 
-![](https://github.com/RedwanAlbadawi/ModelKBDB/blob/master/final_report/chart.png)
+![](https://github.com/RedwanAlbadawi/CS5551Project/blob/master/final_report/chart.PNG)
 
-![](https://github.com/RedwanAlbadawi/ModelKBDB/blob/master/final_report/chart2.png)
+![](https://github.com/RedwanAlbadawi/CS5551Project/blob/master/final_report/chart2.PNG)
 
 
 ## Outcome

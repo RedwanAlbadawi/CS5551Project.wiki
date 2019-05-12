@@ -79,8 +79,6 @@ Clicking the hyperlink for a .h5 file automatically downloads it:
 ![](https://github.com/RedwanAlbadawi/CS5551Project/blob/master/final_report/chart2.PNG)
 
 
-## Outcome
 
-This project was a lot of work but helped me learn so much.  While I did not have time to deploy my app using Heroku, I still plan to complete this before the final project submission.  Also, I was not able to implement the compare functionality but since my project features a simple API, it allows for easily adding more functionality in the future.
 
 

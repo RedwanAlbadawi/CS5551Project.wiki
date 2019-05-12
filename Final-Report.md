@@ -30,27 +30,27 @@ Below is our Login page UI :
 
 ## The Upload and Display for model file 
 
-![](https://github.com/RedwanAlbadawi/ModelKBDB/blob/master/Increment%204/modelkb_page_multiple_uploads.png)
+![](https://github.com/RedwanAlbadawi/CS5551Project/blob/master/Increment%204/modelkb_page_multiple_uploads.png)
 
-![](https://github.com/RedwanAlbadawi/ModelKBDB/blob/master/Increment%204/upload_route_12_files.png)
+![](https://github.com/RedwanAlbadawi/CS5551Project/blob/master/Increment%204/upload_route_12_files.png)
 
-![](https://github.com/RedwanAlbadawi/ModelKBDB/blob/master/Increment%204/display_selected_files.png)
+![](https://github.com/RedwanAlbadawi/CS5551Project/blob/master/Increment%204/display_selected_files.png)
 
-![](https://github.com/RedwanAlbadawi/ModelKBDB/blob/master/Increment%204/mongodb_files_uploaded.png)
+![](https://github.com/RedwanAlbadawi/CS5551Project/blob/master/Increment%204/mongodb_files_uploaded.png)
 
 Also added two drop downs to the page for searching/selecting experiments and displaying their associated artifacts:
 
-![](https://github.com/RedwanAlbadawi/ModelKBDB/blob/master/Increment%204/modelkb_html.png)
+![](https://github.com/RedwanAlbadawi/CS5551Project/blob/master/Increment%204/modelkb_html.png)
 
-![](https://github.com/RedwanAlbadawi/ModelKBDB/blob/master/Increment%204/modelkb_typescript.png)
+![](https://github.com/RedwanAlbadawi/CS5551Project/blob/master/Increment%204/modelkb_typescript.png)
 
-![](https://github.com/RedwanAlbadawi/ModelKBDB/blob/master/Increment%204/project_experiment_select.png)
+![](https://github.com/RedwanAlbadawi/CS5551Project/blob/master/Increment%204/project_experiment_select.png)
 
-![](https://github.com/RedwanAlbadawi/ModelKBDB/blob/master/Increment%204/hyperlinks_display.png)
+![](https://github.com/RedwanAlbadawi/CS5551Project/blob/master/Increment%204/hyperlinks_display.png)
 
 This required a new get route to be added to the app.js file for returning all collections in MongoDB:
 
-![](https://github.com/RedwanAlbadawi/ModelKBDB/blob/master/Increment%204/new_route_to_display_all_collection.png)
+![](https://github.com/RedwanAlbadawi/CS5551Project/blob/master/Increment%204/new_route_to_display_all_collection.png)
 
 Clicking these links will open the artifacts in a separate window:
 
